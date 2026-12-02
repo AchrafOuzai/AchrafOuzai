@@ -4,10 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=D%C3%A9veloppeur+Full+Stack+Java+Spring+Boot+%2F+Angular;Master+en+Ing%C3%A9nierie+Logicielle;En+route+vers+le+DevOps" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AchrafOuzai&label=Vues+du+profil&color=2f81f7&style=flat" alt="Vues du profil" />
-</p>
-
 ---
 
 ## 👋 À propos
@@ -17,7 +13,7 @@
 - Je conçois des API REST sécurisées (JWT) et des applications en architecture microservices
 - Je mets en place des pipelines CI/CD avec Docker et GitHub Actions
 - Localisation : Meknès, Maroc
-- Contact : [LinkedIn](https://www.linkedin.com/in/TON_PROFIL) · [Email](mailto:achrafouzai23@gmail.com)
+- Contact : [LinkedIn](https://www.linkedin.com/in/TON_PROFIL)
 
 ---
 
