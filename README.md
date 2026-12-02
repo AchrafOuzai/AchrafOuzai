@@ -13,7 +13,7 @@
 - Je conçois des API REST sécurisées (JWT) et des applications en architecture microservices
 - Je mets en place des pipelines CI/CD avec Docker et GitHub Actions
 - Localisation : Meknès, Maroc
-- Contact : [LinkedIn](https://www.linkedin.com/in/TON_PROFIL)
+- Contact : [LinkedIn](https://www.linkedin.com/in/achraf-ouzai-7a3932342/)
 
 ---
 
