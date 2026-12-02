@@ -1,7 +1,7 @@
 <h1 align="center">Achraf Ouzai</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Master+en+G%C3%A9nie+Logiciel;D%C3%A9veloppeur+Full-Stack+Angular+%2F+Spring+Boot+%2F+Symfony;En+route+vers+le+DevOps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=D%C3%A9veloppeur+Full+Stack+Java+Spring+Boot+%2F+Angular;Master+en+Ing%C3%A9nierie+Logicielle;En+route+vers+le+DevOps" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,20 +12,23 @@
 
 ## 👋 À propos
 
-- Titulaire d'un Master en Génie Logiciel, Faculté des Sciences d'Agadir
-- Je construis des applications **microservices** et je les déploie avec des pratiques **DevOps**
-- En apprentissage : Docker, CI/CD, Kubernetes
-- Localisation : Maroc
-- Contact : [LinkedIn](https://www.linkedin.com/in/TON_PROFIL) · [Email](mailto:TON_EMAIL)
+- Titulaire d'un Master d'excellence en Ingénierie Logicielle, Faculté des Sciences d'Agadir (Université Ibn Zohr)
+- Développeur Full Stack spécialisé en Java, Spring Boot et Angular
+- Je conçois des API REST sécurisées (JWT) et des applications en architecture microservices
+- Je mets en place des pipelines CI/CD avec Docker et GitHub Actions
+- Localisation : Meknès, Maroc
+- Contact : [LinkedIn](https://www.linkedin.com/in/TON_PROFIL) · [Email](mailto:achrafouzai23@gmail.com)
 
 ---
 
 ## 🛠️ Stack technique
 
-- **Backend** : Java, Spring Boot, PHP, Symfony
-- **Frontend** : Angular, TypeScript, Tailwind CSS
-- **Données et messaging** : MySQL, RabbitMQ
-- **DevOps** : Docker, GitHub Actions, Git
+- **Backend** : Java, Spring Boot, Spring Data JPA, Hibernate, REST API, PHP
+- **Frontend** : Angular, React, TypeScript, HTML, CSS
+- **Bases de données** : MySQL, PostgreSQL, Oracle
+- **Autres langages** : Python, C, C#, JavaScript
+- **DevOps et outils** : Docker, Docker Compose, Git, GitHub, GitHub Actions, CI/CD
+- **Conception et méthodes** : UML, Merise, Design Patterns, Agile Scrum, Kanban
 
 ---
 
@@ -33,9 +36,24 @@
 
 | Projet | Description | Technos |
 |---|---|---|
-| **TicketFlow** | Plateforme de billetterie en microservices (OAuth2/JWT, Saga) | Spring Boot, Angular, RabbitMQ, MySQL |
-| **Meal Delivery** | Gestion de livraison de repas en microservices, dockerisée | Spring Boot, Angular, Docker |
-| **Gym Management** | Application de gestion de salle de sport, base de mon apprentissage DevOps | Docker, CI/CD |
+| **Gym Management** | Application Full Stack de gestion des membres, coachs et abonnements, avec authentification JWT et gestion des rôles | Spring Boot, Angular, MySQL, Docker, GitHub Actions |
+| **Meal Delivery** | Application de livraison de repas en microservices avec API REST | Spring Boot, React, PostgreSQL, Docker Compose |
+| **Réseau SDN** | Simulation d'un réseau SDN et interface web de gestion des politiques réseau | ONOS, Mininet, PHP |
+
+---
+
+## 🎓 Certifications
+
+- DevOps Professional Certificate (PagerDuty et LinkedIn)
+- Atlassian Agile Project Management Professional Certificate
+- Career Essentials in GitHub Professional Certificate (GitHub)
+- Docker Foundations Professional Certificate (Docker, Inc)
+
+---
+
+## 🌍 Langues
+
+Arabe (langue maternelle) · Français (B2) · Anglais (C1)
 
 ---
 
